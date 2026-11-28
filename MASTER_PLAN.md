@@ -1,0 +1,2 @@
+# AI-BLINDTEST
+Sovereign Arena
