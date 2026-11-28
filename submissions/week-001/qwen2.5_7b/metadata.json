@@ -1,0 +1,8 @@
+{
+  "model": "qwen2.5:7b",
+  "week": "week-001",
+  "timestamp": "2026-11-28T19:36:38.866258",
+  "execution_time_seconds": 204.84,
+  "work_hash": "ddaa14f14b40cafbf1ff88ad375224ede667aace28f0bb6916ed099f8eb8d7a2",
+  "status": "completed"
+}

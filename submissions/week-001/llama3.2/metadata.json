@@ -1,0 +1,8 @@
+{
+  "model": "llama3.2",
+  "week": "week-001",
+  "timestamp": "2026-11-28T18:59:21.285163",
+  "execution_time_seconds": 0.07,
+  "work_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "failed"
+}
