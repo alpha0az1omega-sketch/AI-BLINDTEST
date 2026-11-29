@@ -10,20 +10,25 @@ pub struct OnChainState {
 }
 
 pub trait VisionFusionRenderer {
-    fn render(&self, state: &OnChainState) -> String;
+    // Invariant 2 : Le rendu est une fonction pure de l'état.
+    // Simule : render(state) -> Framebuffer/Geometry -> Hash
+    fn render_to_hash(&self, state: &OnChainState) -> String;
 }
 
-pub struct DeterministicRenderer;
+pub struct Deterministic3DRenderer;
 
-impl VisionFusionRenderer for DeterministicRenderer {
-    fn render(&self, state: &OnChainState) -> String {
-        let payload = format!(
-            "{}|{}|{}|{}",
-            state.token_id, state.owner, state.provenance_hash, state.visual_params
-        );
+impl VisionFusionRenderer for Deterministic3DRenderer {
+    fn render_to_hash(&self, state: &OnChainState) -> String {
+        // ÉTAPE 1 : Génération procédurale déterministe du "Vertex Buffer" 
+        // (Dans un vrai moteur WASM, ceci générerait les vertices/bevy mesh)
+        let geometry_seed = format!("{}_{}_{}", state.token_id, state.owner, state.visual_params);
+        
+        // ÉTAPE 2 : Hachage du tampon géométrique pour produire la "preuve de rendu"
         let mut hasher = Sha256::new();
-        hasher.update(payload.as_bytes());
-        format!("RENDER_HASH_{:x}", hasher.finalize())
+        hasher.update(geometry_seed.as_bytes());
+        hasher.update(state.provenance_hash.as_bytes());
+        
+        format!("FRAMEBUFFER_HASH_{:x}", hasher.finalize())
     }
 }
 
@@ -32,18 +37,20 @@ mod tests {
     use super::*;
 
     #[test]
-    fn test_pure_function_invariant() {
+    fn test_3d_render_invariant() {
         let state = OnChainState {
-            token_id: 1,
-            owner: "0xABC".to_string(),
-            visual_params: serde_json::json!({"color": "#FF5733"}),
-            provenance_hash: "ipfs://Qm...".to_string(),
+            token_id: 42,
+            owner: "0xZacharieSYLLA".to_string(),
+            visual_params: serde_json::json!({"color": "#00FF00", "geometry": "fractal"}),
+            provenance_hash: "ipfs://QmVisionFusionGenesis".to_string(),
         };
         
-        let renderer = DeterministicRenderer;
-        let render_1 = renderer.render(&state);
-        let render_2 = renderer.render(&state);
+        let renderer = Deterministic3DRenderer;
+        let hash_1 = renderer.render_to_hash(&state);
+        let hash_2 = renderer.render_to_hash(&state);
         
-        assert_eq!(render_1, render_2);
+        // Preuve : Même état on-chain = Même empreinte de rendu 3D, à 100%
+        assert_eq!(hash_1, hash_2);
+        assert!(hash_1.starts_with("FRAMEBUFFER_HASH_"));
     }
 }
