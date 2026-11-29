@@ -19,5 +19,26 @@
     "hash": "ddaa14f14b40cafbf1ff88ad375224ede667aace28f0bb6916ed099f8eb8d7a2",
     "status": "VERIFIED",
     "timestamp": "2026-11-28T19:36:38.866258"
+  },
+  {
+    "week": "week-002",
+    "model": "llama3.2:latest",
+    "hash": "65e08760767609b50372d9590a40415590d9e462aaf282312ac30b1e54af2dc8",
+    "status": "VERIFIED",
+    "timestamp": "2026-11-29T19:31:17.065860"
+  },
+  {
+    "week": "week-002",
+    "model": "qwen2.5:7b",
+    "hash": "5ece6b8a99b38bea717eaff00ef482e96c7699f8fa9865984898dd96af133d90",
+    "status": "VERIFIED",
+    "timestamp": "2026-11-29T19:33:40.585115"
+  },
+  {
+    "week": "week-002",
+    "model": "deepseek-r1:8b",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "status": "VERIFIED",
+    "timestamp": "2026-11-29T19:42:01.586098"
   }
 ]

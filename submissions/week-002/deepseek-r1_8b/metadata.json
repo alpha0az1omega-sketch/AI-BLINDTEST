@@ -1,0 +1,8 @@
+{
+  "model": "deepseek-r1:8b",
+  "week": "week-002",
+  "timestamp": "2026-11-29T19:42:01.586098",
+  "execution_time_seconds": 498.16,
+  "work_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "completed"
+}
