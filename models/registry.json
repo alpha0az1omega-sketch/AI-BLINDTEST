@@ -1,0 +1,7 @@
+{
+  "week-002": [
+    "llama3.2:latest",
+    "qwen2.5:7b",
+    "deepseek-r1:8b"
+  ]
+}

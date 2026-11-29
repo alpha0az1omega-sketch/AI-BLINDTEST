@@ -3,7 +3,24 @@ name = "vf_renderer"
 version = "0.1.0"
 edition = "2021"
 
+[lib]
+crate-type = ["cdylib", "rlib"]
+
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 sha2 = "0.10"
+# Préparation pour le rendu 3D réel en WASM
+wasm-bindgen = "0.2"
+bevy = { version = "0.14", default-features = false, features = [
+    "bevy_winit",
+    "bevy_render",
+    "bevy_core_pipeline",
+    "bevy_pbr",
+    "bevy_asset",
+    "webgl2", # Fallback pour le web
+] }
+
+[profile.release]
+opt-level = "s" # Optimise pour la taille (crucial pour WASM)
+lto = true
