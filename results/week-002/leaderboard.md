@@ -1,6 +1,6 @@
 # Leaderboard: week-002
 
-| Rank | Model | Hash (Preuve) | Status |
+| Rank | Model | Hash (Proof) | Status |
 |---|---|---|---|
 | 1 | `llama3.2:latest` | `65e08760767609b5...` | ✅ VERIFIED |
 | 2 | `qwen2.5:7b` | `5ece6b8a99b38bea...` | ✅ VERIFIED |

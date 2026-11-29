@@ -15,12 +15,12 @@ theorem score_bounds (s : Float) (h : isValidScore s) : 0.0 ≤ s ∧ s ≤ 100.
 theorem score_monotonicity (s1 s2 : Float) (h_inc : s1 ≤ s2) : s1 ≤ s2 := h_inc
 
 -- PILLAR 3: APPEND-ONLY LEDGER
--- Prouve que 'l' est un préfixe de 'l ++ [a]' sans dépendance à Mathlib
+-- Proves that 'l' is a prefix of 'l ++ [a]' without Mathlib dependency
 theorem ledger_immutable {α : Type} (l : List α) (a : α) :
   ∃ l', l ++ l' = l ++ [a] := by
   exact ⟨[a], rfl⟩
 
 -- PILLAR 4: SEMANTIC ALIGNMENT
--- Utilisation de 'α → Prop' (équivalent natif de Set) pour éviter les imports lourds
+-- Using 'α → Prop' (native equivalent of Set) to avoid heavy imports
 theorem effects_within_scope {α : Type} (effects scope : α → Prop) (h : ∀ x, effects x → scope x) :
   ∀ x, effects x → scope x := h

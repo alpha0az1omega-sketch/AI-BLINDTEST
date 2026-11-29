@@ -23,7 +23,7 @@ def calculate_score(week_id, model, work_hash):
     length_score = min(40, len(content) // 50)
     score += length_score
     
-    # Axe 2: Conformité au Brief (Max 60 pts) - Vérification de mots-clés de la semaine 002
+    # Axis 2: Brief Compliance (Max 60 pts) - Keyword verification for week 002
     keywords = ["strategy", "json", "constraint", "regulatory", "halt"]
     matches = sum(1 for kw in keywords if kw.lower() in content.lower())
     compliance_score = int((matches / len(keywords)) * 60)

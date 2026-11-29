@@ -10,8 +10,8 @@ pub struct OnChainState {
 }
 
 pub trait VisionFusionRenderer {
-    // Invariant 2 : Le rendu est une fonction pure de l'état.
-    // Simule : render(state) -> Framebuffer/Geometry -> Hash
+    // Invariant 2: Render is a pure function of state.
+    // Simulates: render(state) -> Framebuffer/Geometry -> Hash
     fn render_to_hash(&self, state: &OnChainState) -> String;
 }
 
@@ -19,11 +19,11 @@ pub struct Deterministic3DRenderer;
 
 impl VisionFusionRenderer for Deterministic3DRenderer {
     fn render_to_hash(&self, state: &OnChainState) -> String {
-        // ÉTAPE 1 : Génération procédurale déterministe du "Vertex Buffer" 
-        // (Dans un vrai moteur WASM, ceci générerait les vertices/bevy mesh)
+        // STEP 1: Deterministic procedural generation of the "Vertex Buffer" 
+        // (In a real WASM engine, this would generate vertices/bevy mesh)
         let geometry_seed = format!("{}_{}_{}", state.token_id, state.owner, state.visual_params);
         
-        // ÉTAPE 2 : Hachage du tampon géométrique pour produire la "preuve de rendu"
+        // STEP 2: Hash the geometry buffer to produce the "preuve de rendu"
         let mut hasher = Sha256::new();
         hasher.update(geometry_seed.as_bytes());
         hasher.update(state.provenance_hash.as_bytes());
@@ -49,7 +49,7 @@ mod tests {
         let hash_1 = renderer.render_to_hash(&state);
         let hash_2 = renderer.render_to_hash(&state);
         
-        // Preuve : Même état on-chain = Même empreinte de rendu 3D, à 100%
+        // Proof: Same on-chain state = Same 3D render fingerprint, 100%
         assert_eq!(hash_1, hash_2);
         assert!(hash_1.starts_with("FRAMEBUFFER_HASH_"));
     }

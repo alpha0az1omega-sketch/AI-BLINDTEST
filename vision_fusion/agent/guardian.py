@@ -58,23 +58,23 @@ if __name__ == "__main__":
     
     guardian = HermesGuardian()
     
-    print("🛡️  [HERMES GUARDIAN] Démarrage de la surveillance VISION-FUSION...\n")
+    print("🛡️  [HERMES GUARDIAN] Starting VISION-FUSION surveillance...\n")
     
-    # 2. Scénario A : Frontend honnête
-    print("[TEST A] Frontend honnête...")
+    # 2. Scenario A: Honest frontend
+    print("[TEST A] Honest frontend...")
     honest_hash = guardian._calculate_expected_hash(state)
     result_a = guardian.verify_and_heal(state, honest_hash)
-    print(f"Résultat : {result_a['action']} - {result_a['message']}\n")
+    print(f"Result: {result_a['action']} - {result_a['message']}\n")
     
-    # 3. Scénario B : Frontend malveillant (tentative de modifier l'apparence sans changer l'état on-chain)
-    print("[TEST B] Frontend malveillant (injection de hash falsifié)...")
+    # 3. Scenario B: Malicious frontend (attempt to alter appearance without changing on-chain state)
+    print("[TEST B] Malicious frontend (forged hash injection)...")
     malicious_hash = "RENDER_HASH_FAKE_123456789"
     result_b = guardian.verify_and_heal(state, malicious_hash)
-    print(f"Résultat : {result_b['action']}")
-    print(f"Message  : {result_b['message']}")
-    print(f"Correction forcée vers : {result_b['corrected_hash']}\n")
+    print(f"Result: {result_b['action']}")
+    print(f"Message: {result_b['message']}")
+    print(f"Forced correction to: {result_b['corrected_hash']}\n")
     
     # 4. Journal d'audit immuable
-    print("📜 [AUDIT LEDGER] Historique des vérifications :")
+    print("📜 [AUDIT LEDGER] Verification history :")
     for entry in guardian.audit_log:
         print(f"  - Token #{entry['token_id']} : {entry['status']}")

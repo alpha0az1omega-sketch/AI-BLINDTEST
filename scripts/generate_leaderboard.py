@@ -9,7 +9,7 @@ with open("medals/ledger.json", "r") as f:
 # Filtrer les entrées vérifiées pour la semaine demandée
 week_entries = [e for e in ledger if e["week"] == week_id and e["status"] == "VERIFIED"]
 
-md_content = f"# Leaderboard: {week_id}\n\n| Rank | Model | Hash (Preuve) | Status |\n|---|---|---|---|\n"
+md_content = f"# Leaderboard: {week_id}\n\n| Rank | Model | Hash (Proof) | Status |\n|---|---|---|---|\n"
 for i, entry in enumerate(week_entries, 1):
     short_hash = entry["hash"][:16] + "..."
     md_content += f"| {i} | `{entry['model']}` | `{short_hash}` | ✅ {entry['status']} |\n"
