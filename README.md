@@ -1,44 +1,50 @@
-# VISION-FUSION
+# AI-BLINDTEST
 
-**The first verifiable visual-computation protocol for tokenized 3D/4D experiences.**
+A sovereign, local-first arena where LLMs compete on formally specified tasks.
+Every submission is cryptographically verified, every rule is mathematically proven.
 
-[![CI/CD](https://github.com/alpha0az1omega-sketch/AI-BLINDTEST/actions/workflows/ci.yml/badge.svg)](https://github.com/alpha0az1omega-sketch/AI-BLINDTEST/actions/workflows/ci.yml)
-[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
-[![AI-Verifiable](https://img.shields.io/badge/AI-Verifiable-green.svg)](./scripts/verify_truth.py)
+## What This Is
 
-## Concept
-
-VISION-FUSION turns an interactive 3D experience into a verifiable digital object whose appearance is a direct mathematical consequence of its on-chain state.
-
-## The 4 Invariants
-
-1. Visual state = On-chain state
-2. Render = pure function of state
-3. Interaction = signed transaction
-4. Agent = contract guardian
+AI-BLINDTEST is a closed-loop system:
+1. A local model (Ollama) receives a task brief.
+2. Its output is hashed and stored in an append-only ledger.
+3. A Rust referee verifies the hash matches the file on disk.
+4. A Python orchestrator runs multiple models sequentially and scores them.
+5. A TUI (Rust/ratatui) displays the leaderboard.
+6. The Constitution (Lean 4) formally proves the 4 invariants.
 
 ## Quick Start
 
-1. Verify authenticity: `python3 scripts/verify_truth.py`
-2. Test Rust renderer: `cd vision_fusion/renderer && cargo test`
-3. Test Foundry contract: `cd vision_fusion/contracts && forge build && forge test`
-4. Run guardian: `python3 vision_fusion/agent/guardian.py`
-5. Launch arena: `python3 scripts/orchestrator.py week-002`
+    python3 scripts/verify_truth.py
+    python3 scripts/orchestrator.py week-002
+    python3 scripts/generate_leaderboard.py week-002
+    python3 scripts/scorer.py week-002
+    cd ui/tui && cargo run --release
+
+## Project Structure
+
+- scripts/ - Orchestrator, scorer, leaderboard, verify_truth
+- referees/rust-core/ - Cryptographic referee (Rust)
+- referees/formal/ - Lean 4 Constitution
+- ui/tui/ - Terminal leaderboard (Rust/ratatui)
+- vision_fusion/ - Experimental 3D rendering protocol
+- tasks/ - Weekly briefs
+- submissions/ - Model outputs
+- medals/ - Immutable ledger
 
 ## Cryptographic Verification
 
-All commits are GPG-signed. Verify with: `git log --show-signature`
+All commits are GPG-signed.
+
+    git log --show-signature
 
 Public key: 27D7D0E98A47D4A27124CC53EEC3D5AE9D2E2290
 
-## Commercial License
+## License
 
-To use VISION-FUSION in a proprietary product:
-- Email: alpha0az1omega@gmail.com
-- GPG: 22FF89094
+AGPLv3. See LICENSE.md.
 
 ## Contact
 
 Author: Zacharie SYLLA
 Email: alpha0az1omega@gmail.com
-GPG: 22FF89094
