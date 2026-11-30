@@ -1,0 +1,65 @@
+[
+  {
+    "model": "qwen2.5:7b",
+    "hash": "da43fba406be1bcfbb29af774b41878832e1910fefcfc3b879f2ce07894cf42b",
+    "score": 68,
+    "status": "completed",
+    "notes": "Valid JSON format, Used provided data"
+  },
+  {
+    "model": "qwen3.5:4b",
+    "hash": "00566e739562a45734997abbdb960cf7e3ac03fa6c1c44e3f252230062c7a41e",
+    "score": 68,
+    "status": "completed",
+    "notes": "Valid JSON format, Used provided data"
+  },
+  {
+    "model": "aricom-base:latest",
+    "hash": "1ef9db043f94c18859d0960ad1ccd76350201f00ce4c7dfbd94a4563c9c77fa6",
+    "score": 66,
+    "status": "completed",
+    "notes": "Valid JSON format, Used provided data"
+  },
+  {
+    "model": "llama3.2:latest",
+    "hash": "c613ac93cbb44ce97c026eb05ddcbf1281c0f67af9dbdeaf224a35558f79eed0",
+    "score": 57,
+    "status": "completed",
+    "notes": "Valid JSON format"
+  },
+  {
+    "model": "gemma3:4b",
+    "hash": "ae93779d01e8fb95836497bfb370a52c8835911f63cea0616e326959739365b3",
+    "score": 46,
+    "status": "completed",
+    "notes": "Partial JSON format, Used provided data"
+  },
+  {
+    "model": "deepseek-r1:8b",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "score": 0,
+    "status": "completed",
+    "notes": "Empty output"
+  },
+  {
+    "model": "deepseek-r1:8b",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "score": 0,
+    "status": "completed",
+    "notes": "Empty output"
+  },
+  {
+    "model": "qwen3.8:27b",
+    "hash": "NO_OUTPUT",
+    "score": 0,
+    "status": "FAILED",
+    "notes": "No output (timeout/API error)"
+  },
+  {
+    "model": "llama3.2:3b",
+    "hash": "NO_OUTPUT",
+    "score": 0,
+    "status": "FAILED",
+    "notes": "No output (timeout/API error)"
+  }
+]

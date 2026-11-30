@@ -1,0 +1,1 @@
+{"prediction": "BEARISH", "confidence": 0.7, "reasoning": "Recent price drop (-2.3%) and bearish MACD signal indicate a potential downtrend."}
