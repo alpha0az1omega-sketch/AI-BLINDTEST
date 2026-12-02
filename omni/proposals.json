@@ -1,0 +1,30 @@
+{
+  "llama3.2_latest": {
+    "Brazil": 16.67,
+    "India": 20.0,
+    "Vietnam": 25.0,
+    "Nigeria": 13.33,
+    "Indonesia": 25.0
+  },
+  "qwen2.5_7b": {
+    "Brazil": 20.0,
+    "India": 25.0,
+    "Vietnam": 20.0,
+    "Nigeria": 15.0,
+    "Indonesia": 20.0
+  },
+  "gemma3_4b": {
+    "Brazil": 16.67,
+    "India": 16.67,
+    "Vietnam": 12.5,
+    "Nigeria": 25.0,
+    "Indonesia": 29.17
+  },
+  "aricom-base_latest": {
+    "Brazil": 12.5,
+    "India": 25.0,
+    "Vietnam": 18.75,
+    "Nigeria": 18.75,
+    "Indonesia": 25.0
+  }
+}

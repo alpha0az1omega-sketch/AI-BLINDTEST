@@ -1,79 +1,13 @@
 {
-  "protocol": "OMNI-PROTOCOL v0.1",
-  "consensus_allocation": {
-    "Brazil": 17.17,
-    "India": 21.33,
-    "Vietnam": 19.25,
-    "Nigeria": 18.42,
-    "Indonesia": 23.83
+  "consensus": {
+    "Brazil": 0.1,
+    "India": 12.2,
+    "Vietnam": 0.2,
+    "Nigeria": 0.3,
+    "Indonesia": 87.2
   },
-  "sum": 100.0,
-  "nash_check": {
-    "approximate_nash": false,
-    "max_deviation_gain": 2.8104,
-    "per_persona": {
-      "GPT-persona": {
-        "utility_consensus": 2.9158,
-        "utility_best_response": 5.0,
-        "deviation_gain": 2.0842
-      },
-      "Claude-persona": {
-        "utility_consensus": -2.8048,
-        "utility_best_response": -0.8,
-        "deviation_gain": 2.0048
-      },
-      "Hermes-persona": {
-        "utility_consensus": -7.8104,
-        "utility_best_response": -5.0,
-        "deviation_gain": 2.8104
-      },
-      "Ollama-persona": {
-        "utility_consensus": -0.6596,
-        "utility_best_response": 1.0,
-        "deviation_gain": 1.6596
-      },
-      "Quant-persona": {
-        "utility_consensus": 4.346,
-        "utility_best_response": 6.6,
-        "deviation_gain": 2.254
-      }
-    }
-  },
-  "proposals": {
-    "llama3.2:latest": {
-      "Brazil": 16.67,
-      "India": 20.0,
-      "Vietnam": 25.0,
-      "Nigeria": 13.33,
-      "Indonesia": 25.0
-    },
-    "qwen2.5:7b": {
-      "Brazil": 20.0,
-      "India": 25.0,
-      "Vietnam": 20.0,
-      "Nigeria": 15.0,
-      "Indonesia": 20.0
-    },
-    "qwen3.5:4b": {
-      "Brazil": 20.0,
-      "India": 20.0,
-      "Vietnam": 20.0,
-      "Nigeria": 20.0,
-      "Indonesia": 20.0
-    },
-    "gemma3:4b": {
-      "Brazil": 16.67,
-      "India": 16.67,
-      "Vietnam": 12.5,
-      "Nigeria": 25.0,
-      "Indonesia": 29.17
-    },
-    "aricom-base:latest": {
-      "Brazil": 12.5,
-      "India": 25.0,
-      "Vietnam": 18.75,
-      "Nigeria": 18.75,
-      "Indonesia": 25.0
-    }
-  }
+  "is_nash": false,
+  "max_gain": 1.105,
+  "method": "best_response_dynamics_10_iter",
+  "sum": 100.0
 }

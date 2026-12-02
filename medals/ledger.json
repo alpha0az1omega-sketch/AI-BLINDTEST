@@ -4,167 +4,215 @@
     "week": "week-003",
     "timestamp": "2026-11-30T00:43:10.229070",
     "work_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "genesis",
+    "hash": "0a511acb01cadca3feabd6a01b68c40896989b8c5c920904ba6fc0ffa2e860dd"
   },
   {
     "model": "llama3.2:latest",
     "week": "week-003",
     "timestamp": "2026-11-30T00:47:15.050657",
     "work_hash": "c613ac93cbb44ce97c026eb05ddcbf1281c0f67af9dbdeaf224a35558f79eed0",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "0a511acb01cadca3feabd6a01b68c40896989b8c5c920904ba6fc0ffa2e860dd",
+    "hash": "75a2a5c62a88f8636a7f7c4736155057d070d985a9e6039a5cecdb73b12ca094"
   },
   {
     "model": "qwen2.5:7b",
     "week": "week-003",
     "timestamp": "2026-11-30T00:47:50.114415",
     "work_hash": "da43fba406be1bcfbb29af774b41878832e1910fefcfc3b879f2ce07894cf42b",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "75a2a5c62a88f8636a7f7c4736155057d070d985a9e6039a5cecdb73b12ca094",
+    "hash": "8a86420aa8d565bc894bea318c31443348717353c8ff3bd5296f78d6eeaa6b8f"
   },
   {
     "model": "deepseek-r1:8b",
     "week": "week-003",
     "timestamp": "2026-11-30T00:56:14.940428",
     "work_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "8a86420aa8d565bc894bea318c31443348717353c8ff3bd5296f78d6eeaa6b8f",
+    "hash": "69ce4528c6fc1975f38bf42ed27ab118f1fab65887087902939ba4eeb7533ebf"
   },
   {
     "model": "qwen3.5:4b",
     "week": "week-003",
     "timestamp": "2026-11-30T01:00:39.692407",
     "work_hash": "00566e739562a45734997abbdb960cf7e3ac03fa6c1c44e3f252230062c7a41e",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "69ce4528c6fc1975f38bf42ed27ab118f1fab65887087902939ba4eeb7533ebf",
+    "hash": "0d605f17c384d5b90d2d7ece9f59afd54240a38c3decf142cb619ba28eaf667c"
   },
   {
     "model": "qwen3.8:27b",
     "week": "week-003",
     "timestamp": "1795998399",
     "work_hash": "NO_OUTPUT",
-    "status": "FAILED"
+    "status": "FAILED",
+    "prev_hash": "0d605f17c384d5b90d2d7ece9f59afd54240a38c3decf142cb619ba28eaf667c",
+    "hash": "1e843a54a9f734c2aa836c2c8f64ecebddd516a0393a8469d5a191e3ab831443"
   },
   {
     "model": "gemma3:4b",
     "week": "week-003",
     "timestamp": "2026-11-30T01:43:20.193380",
     "work_hash": "ae93779d01e8fb95836497bfb370a52c8835911f63cea0616e326959739365b3",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "1e843a54a9f734c2aa836c2c8f64ecebddd516a0393a8469d5a191e3ab831443",
+    "hash": "920d1be8134f9ba120b75a23aa8ab139c057e0dce8b3bb493000d7e7133f5abd"
   },
   {
     "model": "llama3.2:3b",
     "week": "week-003",
     "timestamp": "1796000380",
     "work_hash": "NO_OUTPUT",
-    "status": "FAILED"
+    "status": "FAILED",
+    "prev_hash": "920d1be8134f9ba120b75a23aa8ab139c057e0dce8b3bb493000d7e7133f5abd",
+    "hash": "a3c658b19ecb8affefbbbd1a82feb5124cef02762682152de4ccb094f87dedfa"
   },
   {
     "model": "aricom-base:latest",
     "week": "week-003",
     "timestamp": "2026-11-30T02:16:00.730401",
     "work_hash": "1ef9db043f94c18859d0960ad1ccd76350201f00ce4c7dfbd94a4563c9c77fa6",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "a3c658b19ecb8affefbbbd1a82feb5124cef02762682152de4ccb094f87dedfa",
+    "hash": "01234719e22aa5ee15a5e23efc4ee7818b0f7675e7c9cbcff142002cc816aa32"
   },
   {
     "model": "llama3.2:latest",
     "week": "week-004",
     "timestamp": "2026-11-30T06:17:23.760469",
     "work_hash": "be882aa0867e74c7f404c410d2ff6e0ff77f83beafad4c82efa065a6d8ba32d6",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "01234719e22aa5ee15a5e23efc4ee7818b0f7675e7c9cbcff142002cc816aa32",
+    "hash": "a3d4d0ce9e03b0284a26307ec8d3c542c50c1f71e5a86371be2842f18237fa99"
   },
   {
     "model": "qwen2.5:7b",
     "week": "week-004",
     "timestamp": "2026-11-30T06:18:04.634181",
     "work_hash": "ad57489c4b2d818c47f47619e5551514822051bf0b0c01dc3247503daaa4c1a5",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "a3d4d0ce9e03b0284a26307ec8d3c542c50c1f71e5a86371be2842f18237fa99",
+    "hash": "95de99e218c34fd8f15b49286b93fdb9191a4a39eea566c90543aa215a17d88a"
   },
   {
     "model": "qwen3.5:4b",
     "week": "week-004",
     "timestamp": "2026-11-30T06:22:09.925704",
     "work_hash": "d765b7f35a2b61e7f43bf167525674f727953ea4f504ad87827f454fca9a8956",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "95de99e218c34fd8f15b49286b93fdb9191a4a39eea566c90543aa215a17d88a",
+    "hash": "7cf8fd3b512e4c7213cfe9bd1beec93b4488a652860d29b95edd409e33246731"
   },
   {
     "model": "gemma3:4b",
     "week": "week-004",
     "timestamp": "2026-11-30T06:22:36.364656",
     "work_hash": "95567b6a0c20c366d03390b992cdc2f793f5dcfbe79e18fb2204308a03de8548",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "7cf8fd3b512e4c7213cfe9bd1beec93b4488a652860d29b95edd409e33246731",
+    "hash": "0498941e05de3bb6bcdec825760d0eb1ced4dcc3789de77bb0f52ec3f2072f9a"
   },
   {
     "model": "aricom-base:latest",
     "week": "week-004",
     "timestamp": "2026-11-30T06:23:04.395665",
     "work_hash": "b8d196c12999c1a3b3dbdd892d742f0c201b8f411de78d9c7c56a0348150f7a9",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "0498941e05de3bb6bcdec825760d0eb1ced4dcc3789de77bb0f52ec3f2072f9a",
+    "hash": "50de7d327fc22858c449b36e7384c0ea286c7aaf865bb9e3a708cb9597697789"
   },
   {
     "model": "llama3.2:latest",
     "week": "week-005",
     "timestamp": "2026-12-02T21:55:31.814414",
     "work_hash": "118672113980c18ded118170a50180f4832438a5b8811822c598d6b18bf9f98c",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "50de7d327fc22858c449b36e7384c0ea286c7aaf865bb9e3a708cb9597697789",
+    "hash": "b4d969bd69f944647e976b2d013944a3bd96576cc6f9ec043d69c7d2fa6fcc27"
   },
   {
     "model": "qwen2.5:7b",
     "week": "week-005",
     "timestamp": "2026-12-02T21:56:45.738481",
     "work_hash": "5e6374536367c6c11b081354b05620e7afcf31d2a978754f1efdf6969d9312d2",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "b4d969bd69f944647e976b2d013944a3bd96576cc6f9ec043d69c7d2fa6fcc27",
+    "hash": "0d955ce6a138d8c746253f36bdb7f6e9155f3e9992b387e374a0c29f3d4367e9"
   },
   {
     "model": "qwen3.5:4b",
     "week": "week-005",
     "timestamp": "2026-12-02T22:01:43.900773",
     "work_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "0d955ce6a138d8c746253f36bdb7f6e9155f3e9992b387e374a0c29f3d4367e9",
+    "hash": "0e23dde2d66b958586d24a9c58e78639066de0a1df396ea20ee7c346aef4376a"
   },
   {
     "model": "gemma3:4b",
     "week": "week-005",
     "timestamp": "2026-12-02T22:02:15.404617",
     "work_hash": "eefea935a54f961dbbca123f4206b716558d10513e007b7d17d6c6728afd2419",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "0e23dde2d66b958586d24a9c58e78639066de0a1df396ea20ee7c346aef4376a",
+    "hash": "e9c8982c4edbcad226f2c4a75057245a9e094645c0886a6f4eb09c6842877854"
   },
   {
     "model": "aricom-base:latest",
     "week": "week-005",
     "timestamp": "2026-12-02T22:02:44.482363",
     "work_hash": "ea11b15aa45d9147991fd3faaa7159302e8dc0865da9a4900eae4508eaacd080",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "e9c8982c4edbcad226f2c4a75057245a9e094645c0886a6f4eb09c6842877854",
+    "hash": "5ccbcf7b2fcc638234afde046b19c4abcbc1e096f0c76fbd676e252deaf0a18a"
   },
   {
     "model": "llama3.2:latest",
     "week": "week-006",
     "timestamp": "2026-12-02T22:17:04.815823",
     "work_hash": "600dd706f3e4c640db8645fe918605450c15bfc7d83bc891687cdef234c8234f",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "5ccbcf7b2fcc638234afde046b19c4abcbc1e096f0c76fbd676e252deaf0a18a",
+    "hash": "e51ccf93c6ccbf7827f0645a5e93fbe40f8a2d082c4bf2e129bbf3bbe86bab13"
   },
   {
     "model": "qwen2.5:7b",
     "week": "week-006",
     "timestamp": "2026-12-02T22:18:39.886595",
     "work_hash": "75435bda7d527a4367fad91a8dfba263ad925f252f3d9365e2f316da703fbec2",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "e51ccf93c6ccbf7827f0645a5e93fbe40f8a2d082c4bf2e129bbf3bbe86bab13",
+    "hash": "1b3e2d3ed1371247556c3d3eb7651ae125450ca381f1e206f79596ff73f837da"
   },
   {
     "model": "qwen3.5:4b",
     "week": "week-006",
     "timestamp": "2026-12-02T22:23:27.435895",
     "work_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "1b3e2d3ed1371247556c3d3eb7651ae125450ca381f1e206f79596ff73f837da",
+    "hash": "0ee7191568cea79c1c3b8a7fa6a4a211887563401756534457a7ff6dee70a834"
   },
   {
     "model": "gemma3:4b",
     "week": "week-006",
     "timestamp": "2026-12-02T22:25:01.167927",
     "work_hash": "975af85afb0f4c36df4b2572684b3e1493d4f8881ab0be59f15a993e8aad6d6b",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "0ee7191568cea79c1c3b8a7fa6a4a211887563401756534457a7ff6dee70a834",
+    "hash": "51f4ea47f7d81bbf0526adb3ab8d6c3d2a58b38b9388464086a60eafaaba4289"
   },
   {
     "model": "aricom-base:latest",
     "week": "week-006",
     "timestamp": "2026-12-02T22:25:43.373994",
     "work_hash": "fb038f538f01451c259b63f107c072e864084fb682c1df72c051d56d6271104b",
-    "status": "completed"
+    "status": "completed",
+    "prev_hash": "51f4ea47f7d81bbf0526adb3ab8d6c3d2a58b38b9388464086a60eafaaba4289",
+    "hash": "aa02862f11a8f0a0192452ff36d18fcf161ca00254eaf5a0d777e2a942d51d84"
   }
 ]

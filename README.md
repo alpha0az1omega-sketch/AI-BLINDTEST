@@ -1,50 +1,28 @@
 # AI-BLINDTEST
 
-A sovereign, local-first arena where LLMs compete on formally specified tasks.
-Every submission is cryptographically verified, every rule is mathematically proven.
+Sovereign LLM arena with cryptographic verification and formal proofs.
 
-## What This Is
+## What works today
+- Local LLM orchestration (Ollama: llama3.2, qwen2.5, gemma3, aricom-base)
+- SHA-256 content hashing + Rust referee
+- Lean 4 formal verification (4 invariants proven)
+- Append-only ledger with hash chain
+- GPG-signed commits (key: 27D7D0E98A47D4A27124CC53EEC3D5AE9D2E2290)
+- 7 weeks of benchmarks (week-001 to week-007)
+- OMNI-PROTOCOL v0.2: ε-Nash equilibrium via best-response dynamics
 
-AI-BLINDTEST is a closed-loop system:
-1. A local model (Ollama) receives a task brief.
-2. Its output is hashed and stored in an append-only ledger.
-3. A Rust referee verifies the hash matches the file on disk.
-4. A Python orchestrator runs multiple models sequentially and scores them.
-5. A TUI (Rust/ratatui) displays the leaderboard.
-6. The Constitution (Lean 4) formally proves the 4 invariants.
+## Research-grade (not production)
+- Lean proofs: structural (sum=100, positivity), not full game-theoretic
+- No Claude/GPT-4 integration yet (Ollama only)
+- No web UI (TUI only)
 
-## Quick Start
-
-    python3 scripts/verify_truth.py
-    python3 scripts/orchestrator.py week-002
-    python3 scripts/generate_leaderboard.py week-002
-    python3 scripts/scorer.py week-002
-    cd ui/tui && cargo run --release
-
-## Project Structure
-
-- scripts/ - Orchestrator, scorer, leaderboard, verify_truth
-- referees/rust-core/ - Cryptographic referee (Rust)
-- referees/formal/ - Lean 4 Constitution
-- ui/tui/ - Terminal leaderboard (Rust/ratatui)
-- vision_fusion/ - Experimental 3D rendering protocol
-- tasks/ - Weekly briefs
-- submissions/ - Model outputs
-- medals/ - Immutable ledger
-
-## Cryptographic Verification
-
-All commits are GPG-signed.
-
-    git log --show-signature
-
-Public key: 27D7D0E98A47D4A27124CC53EEC3D5AE9D2E2290
+## Quick start
+python3 scripts/verify_truth.py
+python3 omni/run_omni.py
+lean omni/nash_proof.lean
 
 ## License
+AGPLv3. Commercial licenses available.
 
-AGPLv3. See LICENSE.md.
-
-## Contact
-
-Author: Zacharie SYLLA
-Email: alpha0az1omega@gmail.com
+## Author
+Zacharie SYLLA — alpha0az1omega@gmail.com
