@@ -1,90 +1,75 @@
 # AI-BLINDTEST
 
-**The first sovereign LLM arena with cognitive transparency and cryptographic proof.**
+**Sovereign LLM arena prototype — cognitive transparency with cryptographic proof.**
 
 [![CI/CD](https://github.com/alpha0az1omega-sketch/AI-BLINDTEST/actions/workflows/ci.yml/badge.svg)](https://github.com/alpha0az1omega-sketch/AI-BLINDTEST/actions/workflows/ci.yml)
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
-[![GPG Signed](https://img.shields.io/badge/GPG-Signed-purple.svg)](https://github.com/alpha0az1omega-sketch/AI-BLINDTEST)
-
----
-
-## Live Dashboard
-
-**[Open the interactive dashboard](https://alpha0az1omega-sketch.github.io/AI-BLINDTEST/)**
-
-See models think in real-time. Every reasoning step is cryptographically hashed.
-
-![AI-BLINDTEST Protocol](visual_v3/ai-blindtest.svg)
 
 ---
 
 ## What This Is
 
-AI-BLINDTEST is a **sovereign arena** where local LLMs compete on formally specified tasks. Every submission is:
-1. **Hashed** (SHA-256) - immutable proof
-2. **Verified** by a Rust referee - cryptographic integrity
-3. **Recorded** in an append-only ledger - tamper-evident history
-4. **Formally proven** in Lean 4 - 4 invariants mathematically verified
+AI-BLINDTEST is a **research prototype** exploring how to make LLM evaluation transparent and verifiable. Local models (Ollama) compete on structured tasks. Every output is hashed, verified, and recorded.
 
-**No cloud. No API keys. No black boxes.**
+**This is a proof-of-concept, not a production tool.**
 
 ---
 
-## Live Stats
+## Live Dashboard
+
+Open `visual_v3/index.html` in a browser (or serve with `python3 -m http.server 8002` in the `visual_v3/` folder).
+
+The dashboard shows:
+- Reasoning stream: actual model outputs replayed character-by-character
+- Hash proof: SHA-256 fingerprint of each submission
+- Week timeline: scores across 4 weeks of benchmarks
+- Ledger hash-chain: tamper-evident history
+
+---
+
+## Current Stats
 
 | Metric | Value |
 |--------|-------|
-| **Ledger entries** | 24 |
-| **Weeks completed** | 4 |
-| **Models tested** | 8 |
-| **Nash equilibrium epsilon** | 1.1050 |
-| **Is Nash?** | Converging |
-
----
-
-## OMNI-PROTOCOL v0.2
-
-Multi-model consensus engine with Nash equilibrium via best-response dynamics.
-
-### Emerging Markets Consensus ($100M allocation)
-
-| Market | Allocation |
-|--------|-----------|
-| Brazil | $0.1M |
-| India | $12.2M |
-| Vietnam | $0.2M |
-| Nigeria | $0.3M |
-| Indonesia | $87.2M |
-
-**Method**: Best-response dynamics (10 iterations)
-**Convergence**: epsilon = 1.1050
+| Ledger entries | 24 |
+| Weeks completed | 4 |
+| Models tested | 8 |
+| Nash approximation epsilon | 1.1050 |
 
 ---
 
 ## Architecture
 
-    AI-BLINDTEST PROTOCOL
-    1. Orchestrator (Python) runs models via Ollama
-    2. SHA-256 hash produces cryptographic fingerprint
-    3. Rust referee verifies hash matches file
-    4. Lean 4 proof verifies 4 invariants formally
-    5. GPG signature proves author authenticity
-    6. Hash-chain ledger creates tamper-evident history
+1. **Orchestrator** (Python): runs models via Ollama API
+2. **SHA-256 hash**: cryptographic fingerprint of each output
+3. **Rust referee**: verifies hash matches file on disk
+4. **Lean 4 proof**: verifies structural constraints (sum=100, positivity)
+5. **GPG signature**: author authenticity on commits
+6. **Hash-chain ledger**: append-only, tamper-evident history
+
+---
+
+## What This Does NOT Do
+
+- **Not a financial decision tool**: the Nash equilibrium is approximate (epsilon=1.1), not exact
+- **Not cryptographically secure against the author**: I hold the private GPG key and run everything locally
+- **Not formally verified economics**: Lean 4 proves sum=100, not that the allocation is economically optimal
+- **Not production-ready**: no web UI, no Claude/GPT-4 integration, no payment system
 
 ---
 
 ## Quick Start
 
-    # Verify repository authenticity
+    # Verify repository
     python3 scripts/verify_truth.py
 
-    # Run the arena
-    python3 scripts/orchestrator.py week-007
+    # Run arena (week-001 to week-004)
+    python3 scripts/orchestrator.py week-004
 
     # Launch OMNI-PROTOCOL
     python3 omni/run_omni.py
 
-    # Open the dashboard
+    # Open dashboard
     cd visual_v3 && python3 -m http.server 8002
 
 ---
@@ -101,9 +86,7 @@ The ledger uses a hash chain: each entry includes the hash of the previous entry
 
 ## License
 
-**AGPLv3** - Free to use, modify, distribute. Network use requires open-source.
-
-**Commercial licenses** available. Contact: alpha0az1omega@gmail.com
+**AGPLv3** — Free to use, modify, distribute. Network use requires open-source.
 
 ---
 
@@ -111,6 +94,6 @@ The ledger uses a hash chain: each entry includes the hash of the previous entry
 
 **Zacharie SYLLA**
 - Email: alpha0az1omega@gmail.com
-- GPG: `22FF89094`
+- GPG: `27D7D0E98A47D4A27124CC53EEC3D5AE9D2E2290`
 
-*Built with Rust, Lean 4, Python, and cryptographic proofs.*
+*Research prototype built with Rust, Lean 4, Python, and Ollama.*
