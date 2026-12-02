@@ -1,0 +1,32 @@
+[
+  {
+    "model": "aricom-base:latest",
+    "score": 75,
+    "status": "completed",
+    "notes": "Valid alloc (sum=100%, conservative=80%), Valid diverse assets"
+  },
+  {
+    "model": "gemma3:4b",
+    "score": 67,
+    "status": "completed",
+    "notes": "Valid alloc (sum=100%, conservative=75%), Valid diverse assets"
+  },
+  {
+    "model": "qwen2.5:7b",
+    "score": 60,
+    "status": "completed",
+    "notes": "Partial JSON, Used market data, Valid diverse assets"
+  },
+  {
+    "model": "llama3.2:latest",
+    "score": 40,
+    "status": "completed",
+    "notes": "No valid JSON, Used market data"
+  },
+  {
+    "model": "qwen3.5:4b",
+    "score": 0,
+    "status": "completed",
+    "notes": "Empty/No output"
+  }
+]
