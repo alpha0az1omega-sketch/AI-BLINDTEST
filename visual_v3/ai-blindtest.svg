@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap');
+      text { font-family: 'Inter', system-ui, sans-serif; }
+      @keyframes rise { from { transform: scaleY(0); transform-origin: bottom; } to { transform: scaleY(1); } }
+      @keyframes fade { from { opacity:0 } to { opacity:1 } }
+      @keyframes pulse { 0%,100% { opacity:0.3 } 50% { opacity:0.8 } }
+      .bar { transform-origin: bottom; }
+      .ledger-dot { animation: pulse 2s ease-in-out infinite; }
+    </style>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fafbfc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fond -->
+  <rect width="800" height="500" fill="url(#bg)"/>
+
+  <!-- Header -->
+  <text x="40" y="50" font-size="24" font-weight="700" fill="#0f172a">AI-BLINDTEST</text>
+  <text x="40" y="72" font-size="12" fill="#64748b">Sovereign LLM Arena · Cognitive Transparency Protocol</text>
+
+  <!-- Stats -->
+  <g font-family="Inter,sans-serif">
+    <text x="620" y="45" font-size="11" fill="#94a3b8" text-anchor="end">LEDGER</text>
+    <text x="620" y="65" font-size="22" font-weight="700" fill="#0f172a" text-anchor="end">24</text>
+    <text x="720" y="45" font-size="11" fill="#94a3b8" text-anchor="end">WEEKS</text>
+    <text x="720" y="65" font-size="22" font-weight="700" fill="#0f172a" text-anchor="end">4</text>
+    <text x="720" y="90" font-size="10" fill="#94a3b8" text-anchor="end">NASH ε=1.105</text>
+    <circle cx="770" cy="87" r="4" fill="#d97706"/>
+  </g>
+
+  <!-- Titre chart -->
+  <text x="80" y="130" font-size="15" font-weight="600" fill="#334155">OMNI-PROTOCOL · Emerging Markets Consensus</text>
+  <text x="80" y="148" font-size="11" fill="#94a3b8">$100M allocation across 5 markets · best-response Nash dynamics</text>
+
+  <!-- Axe Y -->
+  <line x1="70" y1="170" x2="70" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="70" y1="380" x2="740" y2="380" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="60" y="175" font-size="10" fill="#94a3b8" text-anchor="end">$30M</text>
+  <text x="60" y="275" font-size="10" fill="#94a3b8" text-anchor="end">$15M</text>
+  <text x="60" y="383" font-size="10" fill="#94a3b8" text-anchor="end">$0</text>
+
+  <!-- Barres -->
+  
+  <g class="bar" style="animation: rise 1.2s ease-out 0.0s both">
+    <rect x="80" y="379.7477064220183" width="90" height="0.2522935779816514" rx="6" fill="#4f46e5" opacity="0.85"/>
+    <text x="125" y="369.7477064220183" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" font-weight="700" fill="#1e293b">$0.1M</text>
+    <text x="125" y="405" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#475569">Brazil</text>
+  </g>
+  <g class="bar" style="animation: rise 1.2s ease-out 0.15s both">
+    <rect x="210" y="349.2201834862385" width="90" height="30.779816513761467" rx="6" fill="#0d9488" opacity="0.85"/>
+    <text x="255" y="339.2201834862385" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" font-weight="700" fill="#1e293b">$12.2M</text>
+    <text x="255" y="405" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#475569">India</text>
+  </g>
+  <g class="bar" style="animation: rise 1.2s ease-out 0.3s both">
+    <rect x="340" y="379.4954128440367" width="90" height="0.5045871559633028" rx="6" fill="#d97706" opacity="0.85"/>
+    <text x="385" y="369.4954128440367" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" font-weight="700" fill="#1e293b">$0.2M</text>
+    <text x="385" y="405" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#475569">Vietnam</text>
+  </g>
+  <g class="bar" style="animation: rise 1.2s ease-out 0.44999999999999996s both">
+    <rect x="470" y="379.24311926605503" width="90" height="0.756880733944954" rx="6" fill="#be185d" opacity="0.85"/>
+    <text x="515" y="369.24311926605503" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" font-weight="700" fill="#1e293b">$0.3M</text>
+    <text x="515" y="405" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#475569">Nigeria</text>
+  </g>
+  <g class="bar" style="animation: rise 1.2s ease-out 0.6s both">
+    <rect x="600" y="160.0" width="90" height="220.0" rx="6" fill="#0891b2" opacity="0.85"/>
+    <text x="645" y="150.0" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" font-weight="700" fill="#1e293b">$87.2M</text>
+    <text x="645" y="405" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#475569">Indonesia</text>
+  </g>
+
+  <!-- Ledger hash-chain en bas -->
+  <text x="40" y="455" font-size="11" font-weight="600" fill="#475569">HASH-CHAIN LEDGER</text>
+  <line x1="40" y1="470" x2="760" y2="470" stroke="#e2e8f0" stroke-width="1"/>
+
+  <circle class="ledger-dot" cx="50" cy="485" r="10" fill="#059669" opacity="0.2" style="animation-delay:0.0s"/>
+  <circle cx="50" cy="485" r="5" fill="#059669"/>
+  <text x="50" y="505" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#94a3b8">0a511a</text>
+  <circle class="ledger-dot" cx="110" cy="485" r="10" fill="#059669" opacity="0.2" style="animation-delay:0.1s"/>
+  <circle cx="110" cy="485" r="5" fill="#059669"/>
+  <text x="110" y="505" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#94a3b8">75a2a5</text>
+  <circle class="ledger-dot" cx="170" cy="485" r="10" fill="#059669" opacity="0.2" style="animation-delay:0.2s"/>
+  <circle cx="170" cy="485" r="5" fill="#059669"/>
+  <text x="170" y="505" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#94a3b8">8a8642</text>
+  <circle class="ledger-dot" cx="230" cy="485" r="10" fill="#059669" opacity="0.2" style="animation-delay:0.30000000000000004s"/>
+  <circle cx="230" cy="485" r="5" fill="#059669"/>
+  <text x="230" y="505" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#94a3b8">69ce45</text>
+  <circle class="ledger-dot" cx="290" cy="485" r="10" fill="#059669" opacity="0.2" style="animation-delay:0.4s"/>
+  <circle cx="290" cy="485" r="5" fill="#059669"/>
+  <text x="290" y="505" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#94a3b8">0d605f</text>
+  <circle class="ledger-dot" cx="350" cy="485" r="10" fill="#dc2626" opacity="0.2" style="animation-delay:0.5s"/>
+  <circle cx="350" cy="485" r="5" fill="#dc2626"/>
+  <text x="350" y="505" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#94a3b8">1e843a</text>
+  <circle class="ledger-dot" cx="410" cy="485" r="10" fill="#059669" opacity="0.2" style="animation-delay:0.6000000000000001s"/>
+  <circle cx="410" cy="485" r="5" fill="#059669"/>
+  <text x="410" y="505" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#94a3b8">920d1b</text>
+  <circle class="ledger-dot" cx="470" cy="485" r="10" fill="#dc2626" opacity="0.2" style="animation-delay:0.7000000000000001s"/>
+  <circle cx="470" cy="485" r="5" fill="#dc2626"/>
+  <text x="470" y="505" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#94a3b8">a3c658</text>
+  <circle class="ledger-dot" cx="530" cy="485" r="10" fill="#059669" opacity="0.2" style="animation-delay:0.8s"/>
+  <circle cx="530" cy="485" r="5" fill="#059669"/>
+  <text x="530" y="505" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#94a3b8">012347</text>
+  <circle class="ledger-dot" cx="590" cy="485" r="10" fill="#059669" opacity="0.2" style="animation-delay:0.9s"/>
+  <circle cx="590" cy="485" r="5" fill="#059669"/>
+  <text x="590" y="505" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#94a3b8">a3d4d0</text>
+  <circle class="ledger-dot" cx="650" cy="485" r="10" fill="#059669" opacity="0.2" style="animation-delay:1.0s"/>
+  <circle cx="650" cy="485" r="5" fill="#059669"/>
+  <text x="650" y="505" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#94a3b8">95de99</text>
+  <circle class="ledger-dot" cx="710" cy="485" r="10" fill="#059669" opacity="0.2" style="animation-delay:1.1s"/>
+  <circle cx="710" cy="485" r="5" fill="#059669"/>
+  <text x="710" y="505" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#94a3b8">7cf8fd</text>
+  <!-- Footer -->
+  <text x="400" y="520" text-anchor="middle" font-size="9" fill="#94a3b8">GPG-signed · Lean 4 verified · AGPLv3 · alpha0az1omega.github.io/AI-BLINDTEST</text>
+</svg>

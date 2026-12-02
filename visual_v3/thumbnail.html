@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8">
+<style>
+  body { margin:0; background:#fafbfc; display:flex; justify-content:center; align-items:center; min-height:100vh; font-family:Inter,sans-serif; }
+  .frame { width:1200px; height:630px; background:linear-gradient(135deg,#fafbfc 0%,#e2e8f0 100%); padding:60px; box-sizing:border-box; position:relative; overflow:hidden; }
+  .frame::before { content:''; position:absolute; top:-100px; right:-100px; width:400px; height:400px; background:radial-gradient(circle,rgba(79,70,229,0.08) 0%,transparent 70%); }
+  .frame::after { content:''; position:absolute; bottom:-150px; left:-150px; width:500px; height:500px; background:radial-gradient(circle,rgba(13,148,136,0.06) 0%,transparent 70%); }
+  h1 { font-size:52px; font-weight:700; color:#0f172a; letter-spacing:-1.5px; margin:0 0 8px 0; position:relative; z-index:1; }
+  h1 span { color:#4f46e5; }
+  .sub { font-size:18px; color:#64748b; margin-bottom:40px; position:relative; z-index:1; }
+  .stats { display:flex; gap:40px; margin-bottom:40px; position:relative; z-index:1; }
+  .stat { }
+  .stat .n { font-size:42px; font-weight:700; color:#0f172a; }
+  .stat .l { font-size:11px; color:#94a3b8; text-transform:uppercase; letter-spacing:1.5px; }
+  .chart { display:flex; align-items:flex-end; gap:24px; height:220px; position:relative; z-index:1; padding-bottom:30px; border-bottom:1px solid #cbd5e1; }
+  .bar { width:140px; border-radius:8px 8px 0 0; position:relative; display:flex; flex-direction:column; justify-content:flex-start; align-items:center; padding-top:12px; }
+  .bar .v { font-size:20px; font-weight:700; color:#fff; }
+  .bar .m { position:absolute; bottom:-28px; font-size:14px; font-weight:600; color:#475569; white-space:nowrap; }
+  .footer { position:absolute; bottom:20px; left:60px; font-size:12px; color:#94a3b8; }
+</style></head><body>
+<div class="frame">
+  <h1>AI-BLIND<span>TEST</span></h1>
+  <div class="sub">Sovereign LLM Arena · Cognitive Transparency · Nash Equilibrium Verified</div>
+  <div class="stats">
+    <div class="stat"><div class="n">24</div><div class="l">Ledger Entries</div></div>
+    <div class="stat"><div class="n">4</div><div class="l">Weeks Run</div></div>
+    <div class="stat"><div class="n">8</div><div class="l">Models</div></div>
+    <div class="stat"><div class="n" style="color:#d97706">1.105</div><div class="l">Nash ε</div></div>
+  </div>
+  <div class="chart">
+    <div class="bar" style="height:0.22935779816513763px;background:#4f46e5"><div class="v">$0.1M</div><div class="m">Brazil</div></div>
+    <div class="bar" style="height:27.981651376146786px;background:#0d9488"><div class="v">$12.2M</div><div class="m">India</div></div>
+    <div class="bar" style="height:0.45871559633027525px;background:#d97706"><div class="v">$0.2M</div><div class="m">Vietnam</div></div>
+    <div class="bar" style="height:0.6880733944954128px;background:#be185d"><div class="v">$0.3M</div><div class="m">Nigeria</div></div>
+    <div class="bar" style="height:200.0px;background:#0891b2"><div class="v">$87.2M</div><div class="m">Indonesia</div></div>
+  </div>
+  <div class="footer">GPG-signed · Lean 4 verified · AGPLv3 · github.com/alpha0az1omega-sketch/AI-BLINDTEST</div>
+</div>
+<script>
+  // Auto-download PNG au chargement
+  setTimeout(async () => {
+    const el = document.querySelector('.frame');
+    const canvas = document.createElement('canvas');
+    canvas.width = 1200; canvas.height = 630;
+    const ctx = canvas.getContext('2d');
+    // Rendu simple via SVG foreignObject (nécessite navigateur)
+    const svg = new XMLSerializer().serializeToString(document.documentElement);
+    const img = new Image();
+    img.onload = () => { ctx.drawImage(img,0,0,1200,630);
+      const a = document.createElement('a');
+      a.href = canvas.toDataURL('image/png');
+      a.download = 'ai-blindtest-og.png';
+      a.click();
+    };
+    img.src = 'data:image/svg+xml;base64,' + btoa(unescape(encodeURIComponent(svg)));
+  }, 500);
+</script>
+</body></html>
