@@ -17,7 +17,7 @@ AI-BLINDTEST is a **research prototype** exploring how to make LLM evaluation tr
 
 ## Live Dashboard
 
-![Dashboard screenshot](visual_v3/screenshot.svg)
+![AI-BLINDTEST in 30 seconds](visual_v3/hero.svg)
 
 Open `visual_v3/index.html` in a browser (or serve with `python3 -m http.server 8002` in the `visual_v3/` folder).
 
