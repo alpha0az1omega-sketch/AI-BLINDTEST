@@ -17,6 +17,8 @@ AI-BLINDTEST is a **research prototype** exploring how to make LLM evaluation tr
 
 ## Live Dashboard
 
+![Dashboard screenshot](visual_v3/screenshot.svg)
+
 Open `visual_v3/index.html` in a browser (or serve with `python3 -m http.server 8002` in the `visual_v3/` folder).
 
 The dashboard shows:
@@ -64,7 +66,7 @@ The dashboard shows:
     python3 scripts/verify_truth.py
 
     # Run arena (week-001 to week-004)
-    python3 scripts/orchestrator.py week-004
+    python3 scripts/orchestrator.py week-007
 
     # Launch OMNI-PROTOCOL
     python3 omni/run_omni.py
