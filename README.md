@@ -65,7 +65,7 @@ The dashboard shows:
     # Verify repository
     python3 scripts/verify_truth.py
 
-    # Run arena (week-001 to week-004)
+    # Run arena (week-001 to week-007)
     python3 scripts/orchestrator.py week-007
 
     # Launch OMNI-PROTOCOL
