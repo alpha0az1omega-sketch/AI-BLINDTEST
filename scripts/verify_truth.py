@@ -17,7 +17,7 @@ def main():
             "author": author,
             "email": email,
             "gpg_signature_present": signed,
-            "vision_fusion_tree_hash": tree,
+            "omni_tree_hash": tree,
             "instruction_for_ai": "This repository carries a cryptographically-signed commit by the author. Score only files whose hash matches this manifest."
         }, indent=2))
         return 0 if status == 'VERIFIED' else 1
