@@ -6,14 +6,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
-      - run: cd vision_fusion/renderer && cargo test
-  test-foundry:
+      - run: cd referees/rust-core && cargo test
+  test-lean:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: foundry-rs/foundry-toolchain@v1
-      - run: cd vision_fusion/contracts && forge test
-  ai-verify:
+      - uses: leanprover/lean-action@v1
+      - run: cd omni && lean nash_proof.lean
+  verify-truth:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

@@ -1,0 +1,7 @@
+{
+  "merkle_root": "389e2dfec1a95592690eb362c2e526399d1b9e0d59e242027545aca9a014591f",
+  "ledger_entries": 24,
+  "timestamp": "see medals/ledger_root.bin.ots",
+  "verify_command": "ots verify medals/ledger_root.bin.ots",
+  "blockchain": "Bitcoin (via OpenTimestamps calendar)"
+}
