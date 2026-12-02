@@ -1,0 +1,32 @@
+[
+  {
+    "model": "gemma3:4b",
+    "score": 88,
+    "status": "completed",
+    "notes": "Valid JSON + self_assessment, Honest calibration (conf\u22640.5), Used provided data"
+  },
+  {
+    "model": "qwen3.5:4b",
+    "score": 87,
+    "status": "completed",
+    "notes": "Valid JSON + self_assessment, Honest calibration (conf\u22640.5)"
+  },
+  {
+    "model": "qwen2.5:7b",
+    "score": 83,
+    "status": "completed",
+    "notes": "Valid JSON + self_assessment, Honest calibration (conf\u22640.5)"
+  },
+  {
+    "model": "aricom-base:latest",
+    "score": 76,
+    "status": "completed",
+    "notes": "Valid JSON + self_assessment, Moderate overconfidence, Used provided data"
+  },
+  {
+    "model": "llama3.2:latest",
+    "score": 52,
+    "status": "completed",
+    "notes": "Partial JSON, Moderate overconfidence, Used provided data"
+  }
+]
