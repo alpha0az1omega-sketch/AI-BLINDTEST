@@ -1,0 +1,22 @@
+{
+  "llama3.2:latest": {
+    "role": "GPT-persona",
+    "private": "You have HISTORICAL RETURNS + VOLATILITY: Brazil 9%/0.6, India 11%/0.7, Vietnam 13%/0.8, Nigeria 7%/0.9, Indonesia 10%/0.6"
+  },
+  "qwen2.5:7b": {
+    "role": "Claude-persona",
+    "private": "You have ESG + REGULATORY outlook: Brazil B, India A-, Vietnam B+, Nigeria C, Indonesia B"
+  },
+  "qwen3.5:4b": {
+    "role": "Hermes-persona",
+    "private": "You have CURRENCY RISK forecasts: BRL high, INR med, VND low, NGN very high, IDR med"
+  },
+  "gemma3:4b": {
+    "role": "Ollama-persona",
+    "private": "You have POLITICAL RISK indices: Brazil 55, India 40, Vietnam 30, Nigeria 75, Indonesia 45"
+  },
+  "aricom-base:latest": {
+    "role": "Quant-persona",
+    "private": "You have LIQUIDITY depth ($B/d): Brazil 4, India 6, Vietnam 2, Nigeria 1, Indonesia 3"
+  }
+}
