@@ -1,23 +1,51 @@
-# AI-BLINDTEST: STATUS & RECOVERY FILE
-# Last Updated: 2026-11-28
-# DO NOT DELETE. Single source of truth for human and AI agents.
+# AI-BLINDTEST: STATUS
 
-## CURRENT PHASE: MATHEMATICAL VERIFICATION ACHIEVED 🏆
-- [x] Repo created & GPG signed (Zacharie SYLLA).
-- [x] Protocol & Week 001 Brief injected.
-- [x] Execution Engine (`scripts/run_arena.py`) operational.
-- [x] GENESIS: `llama3.2:latest` executed, verified, appended to ledger.
-- [x] STEP A: `qwen2.5:7b` executed, verified, appended to ledger.
-- [x] STEP B: `referees/rust-core` initialized. Referee rewritten in Rust. Ledger appended.
-- [x] STEP C: Lean 4 `Constitution.lean` formally verified (100% sorry-free, zero compilation errors).
-- [x] WEEK 002: Financial Compliance Agent brief created (`tasks/week-002/brief.md`).
+**Last updated**: 2026-12-03 | **Version**: v0.2 (OMNI-PROTOCOL)
 
-## NEXT IMMEDIATE ACTIONS (Choose One)
-- [ ] OPTION 1: Execute Week 002. Test the new financial compliance challenge with a local model.
-- [ ] OPTION 2: Expand the Arena. Refine the scoring rubric, add more models, or build the TUI/WASM interface.
+## What Works Today
 
-## THE BREAKTHROUGH VISION
-Formally Verified Autonomous Financial Agents. Mathematical guarantees of zero unauthorized side-effects.
+- Local LLM orchestration (Ollama: llama3.2, qwen2.5, gemma3, aricom-base)
+- SHA-256 content hashing + Rust referee
+- Lean 4 formal verification (4 invariants proven)
+- Append-only ledger with hash chain
+- GPG-signed commits (key: 27D7D0E98A47D4A27124CC53EEC3D5AE9D2E2290)
+- 4 weeks of benchmarks (week-001 to week-007)
+- OMNI-PROTOCOL v0.2: epsilon-Nash equilibrium (epsilon=1.1050)
+- Interactive dashboard (visual_v3/) with live reasoning stream
+- Shareable SVG (800x500 animated chart)
+- OpenGraph thumbnail (1200x630 PNG)
 
-## EMERGENCY RECOVERY
-Read this file. Execute the first unchecked step.
+## Research-Grade (Not Production)
+
+- Lean proofs: structural (sum=100, positivity), not full game-theoretic
+- No Claude/GPT-4 integration yet (Ollama only)
+- No web UI (dashboard is local HTTP server)
+- Nash equilibrium: approximate (epsilon-Nash), not exact
+
+## Current Stats
+
+- Ledger entries: 24
+- Weeks completed: 4
+- Models tested: 8
+- Nash epsilon: 1.1050
+
+## Next Steps
+
+### Option A: Deepen Research (6 months)
+- Implement exact Nash equilibrium (Lemke-Howson in Rust)
+- Add non-trivial Lean 4 proofs
+- Publish academic paper
+
+### Option B: Build Product (12 months)
+- Web interface (Next.js + Vercel)
+- Claude API + GPT-4 API integration
+- Payment system (Stripe)
+- 10 beta testers
+
+### Option C: Pivot (1 week)
+- Too ambitious for one person
+- Pivot to smaller niche with real customers
+
+---
+
+Zacharie SYLLA - alpha0az1omega@gmail.com
