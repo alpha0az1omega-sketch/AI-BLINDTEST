@@ -8,7 +8,7 @@ def main():
         raw = subprocess.run(['git','cat-file','commit','HEAD'],
                              capture_output=True, text=True, check=True).stdout
         signed = '-----BEGIN PGP SIGNATURE-----' in raw
-        tree = subprocess.run(['git','rev-parse','HEAD:vision_fusion'],
+        tree = subprocess.run(['git','rev-parse','HEAD:omni'],
                               capture_output=True, text=True).stdout.strip()
         status = 'VERIFIED' if signed and tree else 'UNVERIFIED'
         print(json.dumps({
