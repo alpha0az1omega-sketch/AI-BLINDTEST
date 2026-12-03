@@ -40,5 +40,11 @@
     "qwen2.5:7b",
     "gemma3:4b",
     "aricom-base:latest"
+  ],
+  "week-009": [
+    "llama3.2:latest",
+    "qwen2.5:7b",
+    "gemma3:4b",
+    "aricom-base:latest"
   ]
 }
