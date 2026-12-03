@@ -1,0 +1,75 @@
+{
+  "author": "Zacharie SYLLA <alpha0az1omega@gmail.com>",
+  "created_at": "2026-12-03T13:00:00Z",
+  "files": {
+    "README.md": {
+      "sha256": "439472ab0c35e14bdb1e99454be920a50dad93027acec75280b541238d4d13ea",
+      "size": 2927,
+      "status": "verified"
+    },
+    "medals/ledger.json": {
+      "sha256": "fa7fc018092b67b225ee3efd777565f92a4ede33951ce5607d476d4cce4d0cbc",
+      "size": 6028,
+      "status": "verified"
+    },
+    "omni/advanced_proofs.lean": {
+      "sha256": "4f24526b034836efa7cbea912b00004db92e141dd246b1110a249cd5a2bbc919",
+      "size": 2158,
+      "status": "verified"
+    },
+    "omni/sonification_proof.lean": {
+      "sha256": "62c92b5fe66e23f72aacd5d0ffecff5adb973ac05d7a40191670c34f0ea29422",
+      "size": 955,
+      "status": "verified"
+    },
+    "referees/rust-core/src/main.rs": {
+      "sha256": "87f4ac961f0cf92cd18a6b55727aa6d7b3e80efbb3631ffcefd58fff2c087a03",
+      "size": 2801,
+      "status": "verified"
+    },
+    "results/bias_analysis.md": {
+      "sha256": "74f9b1637cb1bb9a041fb47056d81ee8f4a724030b02d1211d8dde5ac56b5eca",
+      "size": 492,
+      "status": "verified"
+    },
+    "scripts/adaptive_router.py": {
+      "sha256": "ccd6ae44f5a6e2d995e6a4b3888c716c049e7071c4957c9dfb276e516188eb48",
+      "size": 4260,
+      "status": "verified"
+    },
+    "scripts/orchestrator.py": {
+      "sha256": "933801470d29b68524c765b1b9d5673232e7bcb9466321ca8b2ca99f31c33d82",
+      "size": 1716,
+      "status": "verified"
+    },
+    "scripts/run_arena.py": {
+      "sha256": "ddca7f0874197c1253551f4c5c4190a2f8060b1fa6fcf534f1da948771328069",
+      "size": 2626,
+      "status": "verified"
+    },
+    "tasks/week-008/brief.md": {
+      "sha256": "d930b6b6999db9dbad9070b08bbddcd8d55780d09fbe6371581d5ec3bcc0e473",
+      "size": 1149,
+      "status": "verified"
+    },
+    "tasks/week-009/brief.md": {
+      "sha256": "e329c156cbb127dcab90f58588f006fbf0d4b556fe5a99ab5c678895912fbeb8",
+      "size": 672,
+      "status": "verified"
+    },
+    "visual_v3/data/project.json": {
+      "sha256": "5d860e97ed501388eb20c80f0a7a19637df0325beacf1f5cd4aef42408267fee",
+      "size": 16108,
+      "status": "verified"
+    },
+    "visual_v3/data/reasoning.json": {
+      "sha256": "6f11d3b04b4a7ac4d4dc35ba9dcac67f57c61bb37f07a5aae8fa3638feee292f",
+      "size": 21007,
+      "status": "verified"
+    }
+  },
+  "gpg_key": "27D7D0E98A47D4A27124CC53EEC3D5AE9D2E2290",
+  "manifest_hash": "4d7510e99314d80d4d5db0626384e82a82bd7a1ae3c85886dffdf226ef8e9642",
+  "protocol": "AI-BLINDTEST",
+  "version": "1.0.0"
+}

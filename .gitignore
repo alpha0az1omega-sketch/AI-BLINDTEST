@@ -1,16 +1,35 @@
-# Rust
-/target
-**/target/
+# Secrets
+.env
+wallet/
+*.key
 
 # Python
-.venv/
 __pycache__/
 *.pyc
+*.pyo
 
-# Logs / OS
-*.log
-.DS_Store
+# Lean
+lake-packages/
+.lake/
+*.olean
+*.ilean
+
+# Node
+node_modules/
+package-lock.json
+
+# Rust
+target/
+
+# Generated
+results/week-*/
+submissions/
+medals/ledger.json
 
 # IDE
 .vscode/
 .idea/
+
+# OS
+.DS_Store
+Thumbs.db
