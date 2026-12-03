@@ -1,0 +1,8 @@
+{
+  "model": "gemma3:4b",
+  "week": "week-008",
+  "timestamp": "2026-12-03T00:59:06.369641",
+  "execution_time_seconds": 62.74,
+  "work_hash": "e4ca669cd71ce0ad175f793de928c47c7e8fd7e99c497e5401b187837f7f2861",
+  "status": "completed"
+}
